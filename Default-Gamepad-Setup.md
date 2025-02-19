@@ -4,8 +4,8 @@
 | C Up/Left/Down/Right | Right Analog stick |
 | DPad Up/Left/Down/Right | DPad |
 | Z trigger | Left Trigger |
-| Left trigger | Left Bumper |
-| Right trigger | Right Bumper |
+| Left trigger | Left Bumper/Shoulder |
+| Right trigger | Right Bumper/Shoulder |
 | Start | Start |
 | A button | Bottom Button (Xbox A Button) |
 | B button | Left Button (Xbox X Button) |
