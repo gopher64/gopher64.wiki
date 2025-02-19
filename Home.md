@@ -4,3 +4,6 @@ Welcome to the gopher64 wiki!
 * [[Default Gamepad Setup|Default-Gamepad-Setup]]
 * [[Default Keyboard Setup|Default-Keyboard-Setup]]
 * [[Hotkeys]]
+
+### System Requirements
+[[SystemRequirements|System-Requirements]]
