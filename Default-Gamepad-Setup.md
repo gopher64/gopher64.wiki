@@ -5,7 +5,7 @@
 | DPad Up/Left/Down/Right | DPad |
 | Z trigger | Left Trigger |
 | Left trigger | Left Bumper |
-| Right trigger | Right Bumbper |
+| Right trigger | Right Bumper |
 | Start | Start |
 | A button | Bottom Button (Xbox A Button) |
 | B button | Left Button (Xbox X Button) |
