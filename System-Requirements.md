@@ -1,0 +1,2 @@
+* A GPU that supports Vulkan 1.1 or higher.
+* A CPU that supports x86-64-v3 (AVX2) instructions
