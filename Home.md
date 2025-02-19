@@ -6,4 +6,4 @@ Welcome to the gopher64 wiki!
 * [[Hotkeys]]
 
 ### System Requirements
-[[SystemRequirements|System-Requirements]]
+[[System Requirements|System-Requirements]]
