@@ -5,5 +5,8 @@ Welcome to the gopher64 wiki!
 * [[Default Keyboard Setup|Default-Keyboard-Setup]]
 * [[Hotkeys]]
 
+### Saves
+* [[Working with SD card saves|Working-with-SD-card-saves]]
+
 ### System Requirements
 [[System Requirements|System-Requirements]]
