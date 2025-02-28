@@ -2,7 +2,7 @@
 | ------------- | ------------- |
 | Toggle Speed Limiter | Alt + F |
 | Toggle Fullscreen | Alt + Enter/Return |
-| Toggle Crop Letterbox | F4 |
+| Toggle Crop Letterbox (when in widescreen mode) | F4 |
 | Save State | F5 |
 | Load State | F7 |
 | End game (when in fullscreen) | Escape |
