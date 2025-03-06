@@ -11,3 +11,7 @@ Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant t
 ### Overclock N64 CPU
 
 This changes the emulated clock rate from 93.75MHz to 125MHz. Because many games relied on the N64's clock rate for in-game timing, it can cause those games to play in "fast forward".
+
+### Configure Input Profile -> Use DirectInput
+
+This is required for some controllers that are not Xbox/Playstation style controllers. Use this option if the program isn't detecting inputs from your controller properly. Should normally remain unchecked.
