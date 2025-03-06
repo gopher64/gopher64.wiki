@@ -12,6 +12,10 @@ Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant t
 
 This changes the emulated clock rate from 93.75MHz to 125MHz. Because many games relied on the N64's clock rate for in-game timing, it can cause those games to play in "fast forward".
 
+### Transfer Pak
+
+When you enable the Transfer Pak for a controller, nothing will happen right away. When you go to open a ROM, you will get 3 open file dialogs back-to-back. First, for the N64 game ROM. Second, for the Game Boy ROM. Third, for the Gamy Boy RAM/Save.
+
 ### Configure Input Profile -> Use DirectInput
 
 This is required for some controllers that are not Xbox/Playstation style controllers. Use this option if the program isn't detecting inputs from your controller properly. Should normally remain unchecked.
