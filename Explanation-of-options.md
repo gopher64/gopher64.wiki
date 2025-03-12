@@ -8,6 +8,10 @@ Most N64 games used [anamorphic widescreen](https://en.wikipedia.org/wiki/Anamor
 
 Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant to be displayed on a 4:3 screen (with black bars on the top and bottom). For these games, you can still use widescreen (stretch), and then hit "F4" while in game to toggle the removal of the black bars.
 
+### Apply CRT shader
+
+This option enables the [crt-aperture](https://docs.libretro.com/shader/crt/#crt-aperture) shader. It also enabled integer scaling, since the shader doesn't look right without that enabled.
+
 ### Overclock N64 CPU
 
 This changes the emulated clock rate from 93.75MHz to 125MHz. Because many games relied on the N64's clock rate for in-game timing, it can cause those games to play in "fast forward".
