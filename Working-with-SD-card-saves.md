@@ -10,7 +10,7 @@ Let's walk through how to use the [N64FlashCartMenu](https://github.com/Polprzew
 
 If I open, and then close the ROM, it will create the SD card image.
 
-Click on the "Open Saves Folder" button in the emulator to go to the save folder and look for:
+Click on the `Open Saves Folder` button in the emulator to go to the save folder and look for:
 ```
 N64FlashcartMenu-F4A4D19519F630B8982358EFEB15A27E43B3538E6AE7E61E0A5394A89950E79D.img
 ```
