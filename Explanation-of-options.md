@@ -10,7 +10,7 @@ Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant t
 
 ### Apply CRT shader
 
-This option enables the [crt-aperture](https://docs.libretro.com/shader/crt/#crt-aperture) shader. It also enables integer scaling, since the shader doesn't look right without that enabled.
+This option enables the [crt-aperture](https://docs.libretro.com/shader/crt/#crt-aperture) shader.
 
 ### Overclock N64 CPU
 
