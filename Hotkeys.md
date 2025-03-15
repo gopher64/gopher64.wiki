@@ -6,3 +6,5 @@
 | Save State | F5 |
 | Load State | F7 |
 | End game (when in fullscreen) | Escape |
+| Lower volume by 5% | [ |
+| Raise volume by 5% | ] |
