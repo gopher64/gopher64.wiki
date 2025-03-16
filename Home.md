@@ -7,6 +7,7 @@ Welcome to the gopher64 wiki!
 
 ### Options
 * [[Explanation of options|Explanation-of-options]]
+* [[Portable Mode|Portable-Mode]]
 
 ### Saves
 * [[Working with SD card saves|Working-with-SD-card-saves]]
