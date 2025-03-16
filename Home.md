@@ -12,6 +12,7 @@ Welcome to the gopher64 wiki!
 ### Saves
 * [[Working with SD card saves|Working-with-SD-card-saves]]
 * [[Converting save files from Simple64 or Project64|Converting-save-files-from-Simple64-or-Project64]]
+* [[Save States|Save-States]]
 
 ### System Requirements
 * [[System Requirements|System-Requirements]]
