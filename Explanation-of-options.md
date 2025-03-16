@@ -6,7 +6,7 @@ This ensures that as you resize the window (or go into full screen), the image r
 
 Most N64 games used [anamorphic widescreen](https://en.wikipedia.org/wiki/Anamorphic_widescreen) (if they supported widescreen). This means the image is horizontally compressed, and the TV is expected to stretch the image back out to the proper size. This emulates one of those TVs.
 
-Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant to be displayed on a 4:3 screen (with black bars on the top and bottom). For these games, you can still use widescreen (stretch), and then hit "F4" while in game to toggle the removal of the black bars.
+Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant to be displayed on a 4:3 screen (with black bars on the top and bottom). For these games, you can still use widescreen (stretch), and then hit `F4` while in game to toggle the removal of the black bars.
 
 ### Apply CRT shader
 
