@@ -14,5 +14,8 @@ Welcome to the gopher64 wiki!
 * [[Converting save files from Simple64 or Project64|Converting-save-files-from-Simple64-or-Project64]]
 * [[Save States|Save-States]]
 
+### Netplay
+* [[Netplay Guide|Netplay-Guide]]
+
 ### System Requirements
 * [[System Requirements|System-Requirements]]
