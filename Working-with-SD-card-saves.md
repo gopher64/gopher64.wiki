@@ -17,16 +17,23 @@ N64FlashcartMenu-F4A4D19519F630B8982358EFEB15A27E43B3538E6AE7E61E0A5394A89950E79
 
 If I had a different SD card image that I wanted to use, I could simply replace this file and then relaunch the ROM.
 
-## Modifying SD card contents
+## Modifying SD card contents on Linux
 
-On Linux/GNOME, I can run this command:
+### GNOME
 ```
 gnome-disk-image-mounter -w N64FlashcartMenu-F4A4D19519F630B8982358EFEB15A27E43B3538E6AE7E61E0A5394A89950E79D.img
 ```
-which will mount the image as a writeable filesystem:
+gnome-disk-image-mounter will mount the image as a writeable filesystem:
 
 ![image](https://github.com/user-attachments/assets/ddb27da0-53d8-4795-9041-286d7e99e55d)
 
-I can then place whatever files I want on the SD card, then eject it and relaunch the ROM:
+You can then place whatever files you want on the SD card, then eject the image.
+
+## Modifying SD card contents on Windows
+Use [OSFMount](https://www.osforensics.com/tools/mount-disk-images.html) to modify the .img file.
+
+## Accessing the new files
+Once the SD card contents have been modified, relaunch the ROM:
+
 ![image](https://github.com/user-attachments/assets/6dcecf80-c35c-4894-852d-5c9b86ab4170)
 
