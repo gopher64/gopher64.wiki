@@ -16,6 +16,12 @@ This option enables the [crt-aperture](https://docs.libretro.com/shader/crt/#crt
 
 This changes the emulated clock rate from 93.75MHz to 125MHz. Because many games relied on the N64's clock rate for in-game timing, it can cause those games to play in "fast forward".
 
+### Disable Expansion Pak
+
+This changes the emulated memory from 8MB to 4MB.
+
+***
+
 ### Transfer Pak
 
 When you enable the Transfer Pak for a controller, nothing will happen right away. When you go to open a ROM, you will get 3 open file dialogs back-to-back. First, for the N64 game ROM. Second, for the Game Boy ROM. Third, for the Gamy Boy RAM/Save. The emulator does not write to the Game Boy save file.
