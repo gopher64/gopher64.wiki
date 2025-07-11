@@ -6,11 +6,13 @@ This ensures that as you resize the window (or go into full screen), the image r
 
 Most N64 games used [anamorphic widescreen](https://en.wikipedia.org/wiki/Anamorphic_widescreen) (if they supported widescreen). This means the image is horizontally compressed, and the TV is expected to stretch the image back out to the proper size. This emulates one of those TVs.
 
-Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant to be displayed on a 4:3 screen (with black bars on the top and bottom). For these games, you can still use widescreen (stretch), and then hit `F4` while in game to toggle the removal of the black bars.
+Some games did letterbox widescreen, which is 16:9 widescreen, but it is meant to be displayed on a 4:3 screen (with black bars on the top and bottom). For these games, you can still use widescreen (stretch), and then hit `F4` while in-game to toggle the removal of the black bars.
 
 ### Apply CRT shader
 
 This option enables the [crt-aperture](https://docs.libretro.com/shader/crt/#crt-aperture) shader.
+
+When using this option, your game window needs to be at least as large as the internal resolution of the game. This means, for example, that if you are playing a 240p game with 4x resolution, your game window needs to be at least 320x4 (1280) by 240x4 (960) pixels, or the image will be black.
 
 ### Overclock N64 CPU
 
@@ -24,7 +26,7 @@ This changes the emulated memory from 8MB to 4MB.
 
 ### Transfer Pak
 
-When you enable the Transfer Pak for a controller, nothing will happen right away. When you go to open a ROM, you will get 3 open file dialogs back-to-back. First, for the N64 game ROM. Second, for the Game Boy ROM. Third, for the Gamy Boy RAM/Save. The emulator does not write to the Game Boy save file.
+When you enable the Transfer Pak for a controller, nothing will happen right away. When you go to open a ROM, you will get 3 open file dialogs back-to-back. First, for the N64 game ROM. Second, for the Game Boy ROM. Third, for the Game Boy RAM/Save. The emulator does not write to the Game Boy save file.
 
 ### Configure Input Profile -> Use DirectInput
 
