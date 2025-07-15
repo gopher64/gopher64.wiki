@@ -1,5 +1,6 @@
 | Function | Key |
 | ------------- | ------------- |
+| Toggle Pause | Alt + P |
 | Toggle Speed Limiter | Alt + F |
 | Toggle Fullscreen | Alt + Enter/Return |
 | Toggle Crop Letterbox (when in widescreen mode) | F4 |
