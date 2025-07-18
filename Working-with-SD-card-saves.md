@@ -1,6 +1,6 @@
 Gopher64 supports SD card saves (emulating an SD card connected to a flashcart).
 
-These saves are stored in the same folder as other saves, they have an `.img` extension.
+These saves are stored in the same folder as other saves, and they have an `.img` extension.
 
 If you start a ROM that uses an SD card, the emulator will automatically create a 64MB image if one does not already exist.
 
@@ -8,7 +8,7 @@ If you start a ROM that uses an SD card, the emulator will automatically create 
 
 Let's walk through how to use the [N64FlashCartMenu](https://github.com/Polprzewodnikowy/N64FlashcartMenu) as an example.
 
-If I open, and then close the ROM, it will create the SD card image.
+If I open and then close the ROM, it will create the SD card image.
 
 Click on the `Open Saves Folder` button in the emulator to go to the save folder and look for:
 ```
