@@ -30,7 +30,7 @@ An example of how to use this feature:
 * Open Gopher64
 * Upload a ROM: `./UNFLoader -r ~/path/to/rom.z64`
 
-This feature can also be used to emulator [N64-NetLib](https://github.com/buu342/N64-NetLib), which uses UNFLoader. However, at this point you would need to compile a custom build of N64-NetLib with the pre-release version of UNFLoader included.
+This feature can also be used to emulate [N64-NetLib](https://github.com/buu342/N64-NetLib), which uses UNFLoader. However, at this point you would need to compile a custom build of N64-NetLib with the pre-release version of UNFLoader included.
 
 ***
 
