@@ -41,3 +41,7 @@ When you enable the Transfer Pak for a controller, nothing will happen right awa
 ### Configure Input Profile -> Use DirectInput
 
 This is required for some controllers that are not Xbox/PlayStation-style controllers. Use this option if the program isn't detecting inputs from your controller properly. It should normally remain unchecked.
+
+### Configure Input Profile -> Deadzone Percentage
+
+This is how far you must move the analog axis before an input is registered.
