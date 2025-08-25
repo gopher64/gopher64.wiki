@@ -1,3 +1,3 @@
 Press `F5` to create a savestate and `F7` to load one.
 
-Save states are not guaranteed to be compatible between versions. For example, a save state created in 1.0.12 may not load in 1.0.13.
+Savestates are not guaranteed to be compatible between versions. For example, a savestate created in 1.0.12 may not load in 1.0.13.
