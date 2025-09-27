@@ -2,7 +2,7 @@
 | ------------- | ------------- |
 | Toggle Pause | Alt + P |
 | Frame Advance (while paused) | / |
-| Toggle Speed Limiter | Alt + F |
+| Toggle Fast Forward | Alt + F |
 | Toggle Fullscreen | Alt + Enter/Return |
 | Toggle Crop Letterbox (when in widescreen mode) | F4 |
 | Change Savestate Slot | Alt + 0-9 |
