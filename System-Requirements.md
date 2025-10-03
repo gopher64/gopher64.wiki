@@ -1,4 +1,4 @@
-* You must completely uninstall Banidcam if you have it installed; it is incompatible with gopher64.
+* You must completely uninstall Bandicam if you have it installed; it is incompatible with gopher64.
 
 ***
 
