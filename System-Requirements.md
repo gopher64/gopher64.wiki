@@ -1,4 +1,4 @@
-* You must completely uninstall Bandicam if you have it installed; it is incompatible with gopher64.
+* You must completely uninstall Bandicam and Mirillis Action if you have them installed; they are incompatible with gopher64.
 
 ***
 
