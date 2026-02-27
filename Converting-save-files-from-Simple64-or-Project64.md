@@ -2,12 +2,16 @@ Gopher64 stores saves in big-endian format (the same as the N64). This means tha
 
 Simple64 (and other mupen64plus-based emulators) and Project64 store SRAM (.sra) and Flash (.fla) saves in reverse (little-endian) format. These need to be converted before they can be used in Gopher64. Mempak and eeprom saves shouldn't need to be converted.
 
+***
+
 Here is an example of how you can convert one of these files on Linux:
 ```
 objcopy -I binary -O binary --reverse-bytes=4 input_file.sra output_file.sra
 ```
 
 You can also go here: https://savefileconverter.com/#/utilities/advanced. Choose "Endian Swap", 4 byte word size, and select your file to have it converted.
+
+***
 
 Once converted, you can click on the `Open Saves Folder` button in the emulator to open the folder with save files on your computer.
 
