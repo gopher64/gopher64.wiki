@@ -7,6 +7,8 @@ Here is an example of how you can convert one of these files on Linux:
 objcopy -I binary -O binary --reverse-bytes=4 input_file.sra output_file.sra
 ```
 
+You can also go here: https://savefileconverter.com/#/utilities/advanced. Choose "Endian Swap", 4 byte word size, and select your file to have it converted.
+
 Once converted, you can click on the `Open Saves Folder` button in the emulator to open the folder with save files on your computer.
 
 Files will be named like this:
