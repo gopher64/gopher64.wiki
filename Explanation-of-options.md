@@ -24,13 +24,9 @@ This changes the emulated memory from 8MB to 4MB.
 
 ### Emulate UNFLoader
 
-After changing this option, you need to close and re-open the emulator. You need to use a [pre-release](https://github.com/buu342/N64-UNFLoader/releases/tag/pre) version of UNFLoader, which contains support for Gopher64.
+You need to use a [pre-release](https://github.com/buu342/N64-UNFLoader/releases/tag/pre) version of UNFLoader, which contains support for Gopher64.
 
-An example of how to use this feature:
-* Open Gopher64
-* Upload a ROM: `./UNFLoader -r ~/path/to/rom.z64`
-
-This feature can also be used to emulate [N64-NetLib](https://github.com/buu342/N64-NetLib), which uses UNFLoader. However, at this point you would need to compile a custom build of N64-NetLib with the pre-release version of UNFLoader included.
+This feature can be used to emulate [N64-NetLib](https://github.com/buu342/N64-NetLib), which uses UNFLoader. However, at this point, you would need to compile a custom build of N64-NetLib with the pre-release version of UNFLoader included.
 
 ***
 
