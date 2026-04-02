@@ -1,5 +1,8 @@
 Welcome to the gopher64 wiki!
 
+### System Requirements
+* [[System Requirements|System-Requirements]]
+
 ### Controls
 * [[Default Gamepad Setup|Default-Gamepad-Setup]]
 * [[Default Keyboard Setup|Default-Keyboard-Setup]]
@@ -16,6 +19,3 @@ Welcome to the gopher64 wiki!
 
 ### Netplay
 * [[Netplay Guide|Netplay-Guide]]
-
-### System Requirements
-* [[System Requirements|System-Requirements]]
