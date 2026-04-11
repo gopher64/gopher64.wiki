@@ -6,6 +6,8 @@ I don't plan on adding this feature, so unless/until something changes, their se
 
 ---
 ### Why don't you just add an achievement list overview to the GUI?
+A list of which achievements you have unlocked is already available on the user's profile on the RetroAchievements website, and the GUI provides a direct link to the user's profile page. The only missing data is the progress a user has made towards a currently locked achievement.
+
 When you click "Open ROM", Gopher64 opens the game in a new process. This means that the GUI does not have access to the memory/data from the game itself. The GUI is essentially a launcher; it does not maintain a connection to the game while the game is running.
 
 Therefore, it is not very easy to pull the achievement list from the game and display it in the GUI. Also, the game window itself only has the ability to show simple text messages across the bottom of the screen.
