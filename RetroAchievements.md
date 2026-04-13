@@ -22,8 +22,12 @@ Unless/until the issue mentioned above is resolved, all achievements earned in h
 ### Challenge Indicators
 When this is enabled, the bottom right of the screen will show a list with achievements that are "primed". These are usually missable achievements, for example, a "finish the level without taking damage" achievement. The achievement would be removed from the list if you took damage.
 
+Pressing F9 while in-game will toggle the display of these indicators.
+
 A maximum of 5 are shown at a time.
 ### Leaderboard Trackers
 Selecting this option enables notifications that will show you when a leaderboard attempt has been submitted. It will also show you a counter with your progress (for example, your time in a race).
+
+Pressing F9 while in-game will toggle the display of these trackers.
 
 Leaderboard stats are submitted to RetroAchievements regardless of this setting. This only controls the on-screen notifications.
