@@ -9,8 +9,8 @@ Welcome to the gopher64 wiki!
 * [[Hotkeys]]
 
 ### Options
-* [[RetroAchievements|RetroAchievements]]
 * [[Explanation of options|Explanation-of-options]]
+* [[RetroAchievements|RetroAchievements]]
 * [[Portable Mode|Portable-Mode]]
 
 ### Saves
