@@ -17,6 +17,8 @@ Would it be possible? Of course, with enough re-architecturing and re-work, but 
 ## Options
 ### Hardcore mode
 https://docs.retroachievements.org/general/faq.html#what-is-hardcore-mode
+
+Unless/until the issue mentioned above is resolved, all achievements earned in hardcore mode will be converted to softcore when processed by the RetroAchievements servers.
 ### Challenge Indicators
 When this is enabled, the bottom right of the screen will show a list with achievements that are "primed". These are usually missable achievements, for example, a "finish the level without taking damage" achievement. The achievement would be removed from the list if you took damage.
 
