@@ -8,6 +8,7 @@
 | Change Savestate Slot | Alt + 0-9 |
 | Save State | F5 |
 | Load State | F7 |
+| Toggle RetroAchievements Indicators | F9 |
 | End game (when in fullscreen) | Escape |
 | Lower volume by 5% | [ |
 | Raise volume by 5% | ] |
