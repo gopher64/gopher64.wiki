@@ -13,3 +13,13 @@ When you click "Open ROM", Gopher64 opens the game in a new process. This means 
 Therefore, it is not very easy to pull the achievement progress from the game and display it in the GUI. Also, the game window itself only has the ability to show simple text messages across the bottom of the screen.
 
 Would it be possible? Of course, with enough re-architecturing and re-work, but I did not see the value in doing that amount of work for such a small feature. As mentioned above, this data is already shown across the bottom of the screen when the player makes progress towards an achievement.
+
+## Options
+### Hardcore mode
+https://docs.retroachievements.org/general/faq.html#what-is-hardcore-mode
+### Challenge Indicators
+When this is enabled, the bottom right of the screen will show a list with achievements that are "primed". These are usually missable achievements, for example, a "finish the level without taking damage" achievement. The achievement would be removed from the list if you took damage.
+
+A maximum of 5 are shown at a time.
+### Leaderboard Trackers
+Selecting this option enables notifications that will show you when a leaderboard attempt has started and stopped. It will also show you a counter with your progress (for example, your time in a race).
