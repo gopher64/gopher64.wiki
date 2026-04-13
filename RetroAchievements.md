@@ -23,3 +23,5 @@ When this is enabled, the bottom right of the screen will show a list with achie
 A maximum of 5 are shown at a time.
 ### Leaderboard Trackers
 Selecting this option enables notifications that will show you when a leaderboard attempt has started and stopped. It will also show you a counter with your progress (for example, your time in a race).
+
+Leaderboard stats are submitted to RetroAchievements regardless of this setting. This only controls the on-screen notifications.
