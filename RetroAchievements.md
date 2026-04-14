@@ -32,4 +32,4 @@ Pressing F9 while in-game will toggle the display of these trackers.
 
 Leaderboard stats are submitted to RetroAchievements regardless of this setting. This only controls the on-screen notifications.
 
-Leaderboards are hardcore-only, and are therefore also affected by the issue mentioned above.
+Leaderboards are hardcore-only, and are therefore also affected by the issue mentioned at the top of this page.
