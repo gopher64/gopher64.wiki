@@ -1,7 +1,7 @@
 ### Why is there a message that says 'Warning: Outdated Emulator'?
 This message comes from the RetroAchievements servers, although it isn't accurate. They mean to say that the emulator is not approved for hardcore mode.
 
-The RetroAchievements team has not granted "hardcore compliant" status to Gopher64 at this time.
+I have requested hardcore verification from the RetroAchievements team; however, they have not granted it to Gopher64 at this time. If you have questions about hardcore achievements in Gopher64, please contact the RetroAchievements team directly.
 
 ## Options
 ### Hardcore mode
