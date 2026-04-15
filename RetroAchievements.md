@@ -23,5 +23,5 @@ Leaderboard stats are submitted to RetroAchievements regardless of this setting.
 
 Leaderboards are hardcore-only and are therefore also affected by the issue mentioned at the top of this page.
 
-# Progress
+## Progress
 Press `F8` while in-game to see the status of in-progress achievements.
