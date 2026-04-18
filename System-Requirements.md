@@ -4,4 +4,4 @@
 
 * A GPU that supports Vulkan 1.1 or higher.
 * A CPU that supports x86-64-v3 (AVX2, roughly Intel Haswell or newer) instructions, or aarch64 (ARMv8.2-A).
-* Windows 10+, MacOS 15+ (Apple silicon), or Linux.
+* Windows 10+, MacOS 15.7+ (Apple silicon), or Linux.
