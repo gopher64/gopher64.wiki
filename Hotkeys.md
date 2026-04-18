@@ -4,6 +4,7 @@
 | Frame Advance (while paused) | / |
 | Toggle Fast Forward | Alt + F |
 | Toggle Fullscreen | Alt + Enter/Return |
+| Show FPS and VI/S | F1 |
 | Toggle Crop Letterbox (when in widescreen mode) | F4 |
 | Change Savestate Slot | Alt + 0-9 |
 | Save State | F5 |
