@@ -32,7 +32,11 @@ This feature can be used to emulate [N64-NetLib](https://github.com/buu342/N64-N
 
 ### Transfer Pak
 
-When you enable the Transfer Pak for a controller, nothing will happen right away. When you go to open a ROM, you will get 3 open file dialogs back-to-back. First, for the N64 game ROM. Second, for the Game Boy ROM. Third, for the Game Boy RAM/Save.
+When you enable the Transfer Pak for a controller, you will get 2 open file dialogs back-to-back. First, for the Game Boy ROM. Second, for the Game Boy RAM/Save.
+
+### Emulate VRU
+
+This emulates the Voice Recognition Unit. Only two games support it: Hey You, Pikachu!, and Densha de Go!. If you are not using it, it should be off, or it will send strange input data to the controller port.
 
 ### Configure Input Profile -> Use DirectInput
 
