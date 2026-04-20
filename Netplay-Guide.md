@@ -8,7 +8,7 @@ Save files, cheats, and settings are synced from the player who creates the room
 You should test your controller in single-player/local mode before trying netplay. Make sure your controller works as expected for a single-player game.
 
 ## Input Lag
-Extreme input lag is usually caused by your computer not playing the game at full speed. If your computer can not play the game at full speed, you will "fall behind" the other player(s). You can try lowering the resolution setting if you have increased it.
+Extreme input lag is usually caused by your computer not playing the game at full speed. If your computer cannot play the game at full speed, you will "fall behind" the other player(s). You can try lowering the resolution setting if you have increased it.
 
 # FAQ
 ## Is P2P supported?
