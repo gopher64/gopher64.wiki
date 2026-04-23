@@ -38,6 +38,8 @@ When you enable the Transfer Pak for a controller, you will get 2 open file dial
 
 This emulates the Voice Recognition Unit. Only two games support it: Hey You, Pikachu!, and Densha de Go!. If you are not using it, it should be off, or it will send strange input data to the controller port.
 
+VRU emulation is not supported on MacOS.
+
 ### Configure Input Profile -> Use DirectInput
 
 This is required for some controllers that are not Xbox/PlayStation-style controllers. Use this option if the program isn't detecting inputs from your controller properly. It should normally remain unchecked.
