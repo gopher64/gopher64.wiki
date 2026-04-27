@@ -7,6 +7,6 @@
 | Left trigger | Left Bumper/Shoulder |
 | Right trigger | Right Bumper/Shoulder |
 | Start | Start |
-| A button | Bottom Button (Nintendo Switch B Button) |
-| B button | Left Button (Nintendo Switch Y Button) |
+| A button | Bottom Button |
+| B button | Left Button |
 | Change Controller Pak | Select |
