@@ -12,4 +12,4 @@
 | Change Controller Pak | , |
 
 ### Note:
-When configuring a new keyboard input profile, the key you choose for "Hotkey Activator" will change the controller pak.
+When configuring a new input profile, the key you choose for "Hotkey Activator" will change the controller pak.
