@@ -9,4 +9,4 @@
 | Start | Start |
 | A button | Bottom Button |
 | B button | Left Button |
-| Change Controller Pak | Select + B |
+| Change Controller Pak | Select + Left Button |
