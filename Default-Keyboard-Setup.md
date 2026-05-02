@@ -11,4 +11,5 @@
 | B button | Left Control |
 | Change Controller Pak | , |
 
-When configuring a new input profile, the "Hotkey Activator" key will change the controller pak if it is set to a keyboard key.
+### Note:
+When configuring a new keyboard input profile, the key you choose for "Hotkey Activator" will change the controller pak.
