@@ -15,3 +15,4 @@
 | Lower volume by 5% | [ |
 | Raise volume by 5% | ] |
 | Reset Game | F12 |
+| Change Pak | Hotkey Activator | Hotkey + B |
