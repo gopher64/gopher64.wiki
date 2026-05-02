@@ -1,5 +1,5 @@
-| Function | Key |
-| ------------- | ------------- |
+| Function | Key | Controller |
+| ------------- | ------------- | ------------- |
 | Toggle Pause | Alt + P |
 | Frame Advance (while paused) | / |
 | Toggle Fast Forward | Alt + F |
@@ -7,11 +7,11 @@
 | Toggle showing FPS and VI/S | F1 |
 | Toggle Crop Letterbox (when in widescreen mode) | F4 |
 | Change Savestate Slot | Alt + 0-9 |
-| Save State | F5 |
-| Load State | F7 |
+| Save State | F5 | Hotkey + L |
+| Load State | F7 | Hotkey + R |
 | Show in-progress RetroAchievements | F8 |
 | Toggle RetroAchievements Indicators | F9 |
-| End game (when in fullscreen) | Escape |
+| End game | Escape (when in fullscreen) | Hotkey + Start |
 | Lower volume by 5% | [ |
 | Raise volume by 5% | ] |
 | Reset Game | F12 |
