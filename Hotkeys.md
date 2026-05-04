@@ -2,7 +2,7 @@
 | ------------- | ------------- | ------------- |
 | Toggle Pause | Alt + P |
 | Frame Advance (while paused) | / |
-| Toggle Fast Forward | Alt + F |
+| Toggle Fast Forward | Alt + F | Hotkey + Z |
 | Toggle Fullscreen | Alt + Enter/Return |
 | Toggle showing FPS and VI/S | F1 |
 | Toggle Crop Letterbox (when in widescreen mode) | F4 |
