@@ -10,4 +10,4 @@
 | A button | Bottom Button |
 | B button | Left Button |
 | Hotkey Activator | Select (Hold while pressing hotkey) |
-| Change Controller Pak | Hotkey + B Button |
+| Change Controller Pak | Hotkey Activator + B Button |
