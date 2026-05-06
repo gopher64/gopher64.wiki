@@ -1,3 +1,7 @@
+### SSAA downscaling
+
+This is used in conjunction with upscaling. It brings the upscaled image back down to the native resolution. This is called [supersampling anti-aliasing (SSAA)](https://en.wikipedia.org/wiki/Supersampling).
+
 ### Integer scaling
 
 This ensures that as you resize the window (or go into full screen), the image resolution remains an integer multiple of the native resolution. This reduces artifacts when scaling the image, but means it may not use the entire visible space.
