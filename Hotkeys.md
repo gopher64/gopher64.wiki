@@ -7,8 +7,8 @@
 | Toggle showing FPS and VI/S | F1 |
 | Toggle Crop Letterbox (when in widescreen mode) | F4 |
 | Change Savestate Slot | Alt + 0-9 |
-| Save State | F5 | Hotkey + L |
-| Load State | F7 | Hotkey + R |
+| Save State | F5 | Hotkey Activator + L |
+| Load State | F7 | Hotkey Activator + R |
 | Show in-progress RetroAchievements | F8 |
 | Toggle RetroAchievements Indicators | F9 |
 | End game | Escape (when in fullscreen) | Hotkey Activator + Start |
