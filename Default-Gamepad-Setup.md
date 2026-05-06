@@ -9,5 +9,5 @@
 | Start | Start |
 | A button | Bottom Button |
 | B button | Left Button |
-| Hotkey Activator | Select (Hold) |
+| Hotkey Activator | Select (Hold while pressing hotkey) |
 | Change Controller Pak | Hotkey + B Button |
