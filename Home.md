@@ -1,7 +1,8 @@
 Welcome to the gopher64 wiki!
 
-### System Requirements
+### General Info
 * [[System Requirements|System-Requirements]]
+* [[Security]]
 
 ### Controls
 * [[Default Gamepad Setup|Default-Gamepad-Setup]]
