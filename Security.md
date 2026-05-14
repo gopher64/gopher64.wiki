@@ -14,3 +14,4 @@ Like most programs, Gopher64 depends on external libraries. You can see a list o
     4. [Homebrew](https://formulae.brew.sh/cask/gopher64) (MacOS)
 2. You should use a sandboxed version of the program. The MacOS version is always sandboxed. A sandboxed version of Gopher64 for Linux is available on [Flathub](https://flathub.org/en/apps/io.github.gopher64.gopher64). On Windows, if you download Gopher64 via the itch.io app, you can enabling [sandboxing](https://itch.io/docs/itch/using/sandbox.html).
     1. Sandboxing means that the application cannot see your filesystem. It can only see files that you select via the "Open File" dialogues. This will block any kind of password sniffing, file deletion, personal data stealing attempts from malware.
+    2. Many emulators disable this sandboxing in Flatpak by enabling the `--filesystem=host:ro` permission, which gives read-only access to the entire filesystem. Gopher64 does not do this.
