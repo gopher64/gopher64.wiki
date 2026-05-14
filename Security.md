@@ -4,7 +4,7 @@ Emulators have been the subject of [targeted attacks](https://securitylabs.datad
 Like most programs, Gopher64 depends on external libraries. You can see a list of them in the [Cargo.toml](https://github.com/gopher64/gopher64/blob/main/Cargo.toml) under `dependencies`. I do not personally audit every line of code in these dependencies, although I do keep them updated, and they are [regularly scanned](https://github.com/gopher64/gopher64/blob/main/.github/workflows/sec.yml) for security vulnerabilities.
 ### What I do
 1. Gopher64 is mostly written in Rust, which guards against memory-related vulnerabilities that can exist in C/C++ code.
-2. The Flatpak and MacOS builds have a very tight sandbox. The only files they have access to on your system are the ones you select via the "Open File" dialogues. Windows builds can also be sandboxed via the itch.io app.
+2. The Flatpak and MacOS builds have a very tight sandbox. The only files they have access to on your system are the ones you select via the "Open File" dialogs. Windows builds can also be sandboxed via the itch.io app.
 3. The Windows and MacOS builds are codesigned. This means that the program cannot be modified after release without the OS triggering a warning. On Linux, Flatpak verifies the program's integrity using the sha256sum.
 4. I utilize security features available from GitHub. For example, 2FA and [Immutable Releases](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases).
 5. I release assets directly from CI. This means that the sha256sum of the assets built on GitHub Actions matches exactly with the assets included in the GitHub release. This ensures that the files were not built using modified source code.
@@ -15,5 +15,5 @@ Like most programs, Gopher64 depends on external libraries. You can see a list o
     3. [Flathub](https://flathub.org/en/apps/io.github.gopher64.gopher64) (Linux)
     4. [Homebrew](https://formulae.brew.sh/cask/gopher64) (MacOS)
 2. You should use a sandboxed version of the program. The MacOS version is always sandboxed. A sandboxed version of Gopher64 for Linux is available on [Flathub](https://flathub.org/en/apps/io.github.gopher64.gopher64). On Windows, if you download Gopher64 via the itch.io app, you can enable [sandboxing](https://itch.io/docs/itch/using/sandbox.html).
-    1. Sandboxed Gopher64 can only see files that you select via the "Open File" dialogues. This will block any password sniffing, file deletion, or personal data-stealing attempts by malware.
+    1. Sandboxed Gopher64 can only see files that you select via the "Open File" dialogs. This will block any password sniffing, file deletion, or personal data-stealing attempts by malware.
     2. On Windows/itch.io, when you enable sandboxing, it creates a new user (C:\Users\itch-player-xxxxxx). Gopher64 will run as this user, which means you'll need to put your ROMs somewhere that this user can access them.
