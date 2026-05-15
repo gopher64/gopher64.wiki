@@ -24,7 +24,7 @@ Leaderboards are hardcore-only and are therefore also affected by the issue ment
 ### Discord Rich Presence
 Enabling this will mirror your RetroAchievements Rich Presence to Discord.
 
-This may not work on MacOS because of incompatibilities with the app sandboxing that is in place.
+This may not work on MacOS because of incompatibilities with app sandboxing.
 
 ## Progress
 Press `F8` while in-game to see the status of in-progress achievements.
