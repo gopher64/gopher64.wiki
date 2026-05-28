@@ -1,7 +1,7 @@
 ### Background
 Emulators have been the subject of [targeted attacks](https://securitylabs.datadoghq.com/articles/backdoored-cemu-release-teampcp-supply-chain-campaign/) and coding mistakes that lead to vulnerabilities [1](https://github.com/advisories/GHSA-2cg7-x3pg-q7xf) [2](https://gist.github.com/aglab2/6bb351c4bd0ac6e13c931e03aa8f9949).
 
-Like most programs, Gopher64 depends on external libraries. You can see a list of them in the [Cargo.toml](https://github.com/gopher64/gopher64/blob/main/Cargo.toml) under `dependencies`. I do not personally audit every line of code in these dependencies, although I do keep them updated, and they are [regularly scanned](https://github.com/gopher64/gopher64/blob/main/.github/workflows/sec.yml) for security vulnerabilities.
+Like most programs, Gopher64 depends on external libraries. You can see a list of them in [Cargo.toml](https://github.com/gopher64/gopher64/blob/main/Cargo.toml) under `dependencies`. I do not personally audit every line of code in these dependencies, although I do keep them updated, and they are [regularly scanned](https://github.com/gopher64/gopher64/blob/main/.github/workflows/sec.yml) for security vulnerabilities.
 ### What I do
 1. Gopher64 is mostly written in Rust, which guards against memory-related vulnerabilities that can exist in C/C++ code.
 2. The Flatpak and MacOS builds have a very tight sandbox. The only files they have access to on your system are the ones you select via the "Open File" dialogs. Windows builds can also be sandboxed via the itch.io app.
