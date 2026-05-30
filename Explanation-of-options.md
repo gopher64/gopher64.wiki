@@ -26,6 +26,10 @@ This changes the emulated clock rate from 93.75MHz to 125MHz. Because many games
 
 This changes the emulated memory from 8MB to 4MB.
 
+### Enable Rewind
+
+A savestate is taken automatically every second. You can press F6 (or Hotkey Activator+CLeft on a gamepad) to rewind. Each time you press it, you will go back 1 second further. You can go back a maximum of 30 seconds.
+
 ### Emulate UNFLoader
 
 You need to use a [pre-release](https://github.com/buu342/N64-UNFLoader/releases/tag/pre) version of UNFLoader, which contains support for Gopher64.
