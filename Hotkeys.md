@@ -8,7 +8,7 @@
 | Toggle Crop Letterbox (when in widescreen mode) | F4 |
 | Change Savestate Slot | Alt + 0-9 |
 | Save State | F5 | Hotkey Activator + L |
-| Rewind 1 second | F6 | Hotkey Activator + C Left |
+| Rewind 1 second (when rewind is enabled) | F6 | Hotkey Activator + C Left |
 | Load State | F7 | Hotkey Activator + R |
 | Show in-progress RetroAchievements | F8 |
 | Toggle RetroAchievements Indicators | F9 |
