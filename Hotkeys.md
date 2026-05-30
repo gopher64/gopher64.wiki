@@ -9,6 +9,7 @@
 | Change Savestate Slot | Alt + 0-9 |
 | Save State | F5 | Hotkey Activator + L |
 | Load State | F7 | Hotkey Activator + R |
+| Rewind 1 second | F6 | Hotkey Activator + C Left |
 | Show in-progress RetroAchievements | F8 |
 | Toggle RetroAchievements Indicators | F9 |
 | End game | Escape (when in fullscreen) | Hotkey Activator + Start |
