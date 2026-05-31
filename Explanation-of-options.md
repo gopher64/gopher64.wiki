@@ -28,7 +28,7 @@ This changes the emulated memory from 8MB to 4MB.
 
 ### Enable Rewind
 
-A savestate is taken automatically every second. You can press F6 (or Hotkey Activator+CLeft on a gamepad) to rewind. Rewind happens in 1-second steps. You can go back a maximum of 30 seconds.
+Once enabled, you can press F6 (or Hotkey Activator+CLeft on a gamepad) to rewind. Rewind happens in 1-second steps. You can go back a maximum of 30 seconds.
 
 ### Emulate UNFLoader
 
