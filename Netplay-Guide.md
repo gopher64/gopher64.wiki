@@ -1,27 +1,24 @@
 ## Finding games to play
-You can join the #netplay Discord channel here: https://discord.gg/JyW6ZgBUyS. This channel is for netplay discussion. There is also a bot that will announce new rooms when they are created.
+You can join the #netplay Discord channel here: https://discord.gg/JyW6ZgBUyS. This channel is for netplay discussion. 
 
 ## Syncing saves and settings
-Save files, cheats, and settings are synced from the player who creates the room (their save files and settings will be used for everyone).
+Save files, cheats, and settings are synced from the first player (their save files and settings will be used for everyone).
 
 ## Controller
 You should test your controller in single-player/local mode before trying netplay. Make sure your controller works as expected for a single-player game.
 
-## Input Lag
-Extreme input lag is usually caused by your computer not playing the game at full speed. If your computer cannot play the game at full speed, you will "fall behind" the other player(s). You can try lowering the resolution setting if you have increased it.
+## Local Input Delay
+Adding input delay reduces the number of rollbacks by giving remote inputs time to arrive before they are needed. The trade-off is a small but constant increase in perceived input latency. This is usually preferable to frequent rollbacks at higher network latencies. A number is recommended to you in the waiting room, which is based on your ping to the other players.
 
 # FAQ
 ## Is P2P supported?
-No, gopher64 netplay is server-based. Don't let that discourage you, gopher64 netplay is not based on legacy technologies like Kaillera. It was written from scratch specifically for gopher64, and designed with input latency in mind.
+Yes, gopher64 uses [GGRS](https://github.com/gschup/ggrs), which is an implementation of rollback networking. There is a server which facilities matchmaking and NAT traversal, but all player inputs are transmitted P2P.
 
 ## Do I need to forward ports to host a session?
-No, because gopher64 netplay is server-based, there is no need to port forward.
+No, Gopher64 hosts a NAT traversal server, which should make port forwarding unnecessary.
 
 ## Will playing with someone with a high ping cause input latency?
-gopher64 netplay manages input latency differently than legacy N64 netplay technologies. If someone has a high ping, only their input latency will be affected; it will not affect the latency of the other players.
+No, rollback netplay means that your peers' ping does not affect your input latency. You can read about how rollback works [here](https://drive.google.com/file/d/1cV0fY8e_SC1hIFF5E1rT8XRVRzPjU8W9/view). Playing with someone with a high ping will cause more rollbacks (unless you set a high local input delay), which increases the load on your system, as well as makes the game more "jumpy".
 
 ## What is the bandwidth usage like?
 No specific measurements have been done, but gopher64 netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
-
-## Can the server run in a LAN?
-Yes, the server is open source, available here: https://github.com/gopher64/gopher64-netplay-server. When the server is running on a LAN, clients on the same LAN will be able to auto-discover it. The server will show up in the server browser on each client automatically.
