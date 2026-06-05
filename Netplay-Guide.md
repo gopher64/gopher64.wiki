@@ -21,4 +21,4 @@ No, Gopher64 hosts a NAT traversal server, which should make port forwarding unn
 No, rollback netplay means that your peers' ping does not affect your input latency. You can read about how rollback works [here](https://drive.google.com/file/d/1cV0fY8e_SC1hIFF5E1rT8XRVRzPjU8W9/view). Playing with someone with a high ping will cause more rollbacks (unless you set a high local input delay), which increases the load on your system, as well as makes the game more "jumpy".
 
 ## What is the bandwidth usage like?
-No specific measurements have been done, but gopher64 netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
+No specific measurements have been done, but Gopher64 netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
