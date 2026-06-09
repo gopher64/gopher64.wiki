@@ -15,5 +15,7 @@
 | End game | Escape (when in fullscreen) | Hotkey Activator + Start |
 | Lower volume by 5% | [ |
 | Raise volume by 5% | ] |
+| Decrease netplay input delay (player 1 only) | Alt + [ |
+| Increase netplay input delay (player 1 only) | Alt + ] |
 | Reset Game | F12 |
 | Change Pak | Hotkey Activator | Hotkey Activator + B |
