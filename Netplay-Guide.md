@@ -19,8 +19,5 @@ Yes, gopher64 uses [GGRS](https://github.com/gschup/ggrs). There is a server whi
 ## Do I need to forward ports to host a session?
 No, Gopher64 hosts a NAT traversal server, which should make port forwarding unnecessary.
 
-## Will playing with someone with a high ping cause input latency?
-The waiting room will recommend an amount of local input latency to set for your game. The higher the ping between you and your peers, the higher this value will need to be.
-
 ## What is the bandwidth usage like?
 No specific measurements have been done, but Gopher64 netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
