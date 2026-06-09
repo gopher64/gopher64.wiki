@@ -8,7 +8,7 @@ Save files, cheats, and settings are synced from the first player (their save fi
 You should test your controller in single-player/local mode before trying netplay. Make sure your controller works as expected for a single-player game.
 
 ## Local Input Delay
-A number is recommended to you in the waiting room, which is based on your ping to the other players. Setting this too low will cause the game to freeze as it waits for inputs from other players. It can be decreased in-game by pressing Alt+[, and increased by pressing Alt+].
+A number is recommended to you in the waiting room, which is based on your ping to the other players. Setting this too low will cause the game to freeze as it waits for inputs from other players. It can be decreased in-game by pressing `Alt+[`, and increased by pressing `Alt+]`.
 
 Only the first player can change this value.
 
