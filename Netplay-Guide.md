@@ -14,7 +14,10 @@ Only the first player can change this value.
 
 # FAQ
 ## Is P2P supported?
-Yes, gopher64 uses [GGRS](https://github.com/gschup/ggrs). There is a server which facilities matchmaking and NAT traversal, but all player inputs are transmitted P2P.
+Yes, Gopher64 uses [GGRS](https://github.com/gschup/ggrs). There is a server which facilities matchmaking and NAT traversal, but all player inputs are transmitted P2P.
+
+## Is rollback supported?
+No, although Gopher64 uses [GGRS](https://github.com/gschup/ggrs), rollback is not currently supported.
 
 ## Do I need to forward ports to host a session?
 No, Gopher64 hosts a NAT traversal server, which should make port forwarding unnecessary.
