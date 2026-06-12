@@ -16,6 +16,9 @@ Only the first player can change this value.
 ## Is P2P supported?
 Yes, Gopher64 uses [GGRS](https://github.com/gschup/ggrs). There is a server which facilities matchmaking and NAT traversal, but all player inputs are transmitted P2P.
 
+## What do I do if the game is laggy/choppy?
+Have player 1 try increasing the input delay by pressing `Alt+]`.
+
 ## Is rollback supported?
 No, although Gopher64 uses [GGRS](https://github.com/gschup/ggrs), rollback is not currently supported.
 
