@@ -14,7 +14,7 @@ Only the first player can change this value.
 
 # FAQ
 ## Is P2P supported?
-Yes, Gopher64 networking is always a full mesh P2P. If a direct connection cannot be made between peers, it will automatically fall back to using a [TURN](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) server.
+Yes, Gopher64 networking is always a full mesh P2P. If a direct connection cannot be made between peers, it will automatically fall back to using a [TURN](https://developers.cloudflare.com/realtime/turn/what-is-turn/) server.
 
 ## What do I do if the game is laggy/choppy?
 Have player 1 try increasing the input delay by pressing `Alt+]`.
