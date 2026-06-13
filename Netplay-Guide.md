@@ -14,7 +14,7 @@ Only the first player can change this value.
 
 # FAQ
 ## Is P2P supported?
-Yes, Gopher64 uses [GGRS](https://github.com/gschup/ggrs). There is a server which facilities matchmaking and NAT traversal, but all player inputs are transmitted P2P.
+Yes, Gopher64 networking is always a full mesh P2P. If a direct connection cannot be made between peers, it will automatically fall back to using a [TURN](https://en.wikipedia.org/wiki/Traversal_Using_Relays_around_NAT) server.
 
 ## What do I do if the game is laggy/choppy?
 Have player 1 try increasing the input delay by pressing `Alt+]`.
@@ -23,7 +23,7 @@ Have player 1 try increasing the input delay by pressing `Alt+]`.
 No, although Gopher64 uses [GGRS](https://github.com/gschup/ggrs), rollback is not currently supported.
 
 ## Do I need to forward ports to host a session?
-No, Gopher64 hosts a NAT traversal server, which should make port forwarding unnecessary.
+No, Gopher64 uses WebRTC for networking, including STUN/TURN for NAT traversal; port forwarding is not necessary.
 
 ## What is the bandwidth usage like?
 No specific measurements have been done, but Gopher64 netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
