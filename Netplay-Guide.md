@@ -17,7 +17,7 @@ Only the first player can change this value.
 Yes, Gopher64 networking is always a full mesh P2P. If a direct connection cannot be made between peers, it will automatically fall back to using a [TURN](https://developers.cloudflare.com/realtime/turn/what-is-turn/) server.
 
 ## What do I do if the game is laggy/choppy?
-Have player 1 try increasing the input delay by pressing `Alt+]`.
+Have player 1 try increasing the input delay by pressing `Alt+]`. It could also be that one (or more) of the players cannot run the game at full speed. They could try lowering the resolution upscaling setting if it is set higher than 1x (this doesn't take effect until the game is restarted).
 
 ## Is rollback supported?
 No, although Gopher64 uses [GGRS](https://github.com/gschup/ggrs), rollback is not currently supported.
