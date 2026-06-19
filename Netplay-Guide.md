@@ -28,4 +28,4 @@ No, although Gopher64 uses [GGRS](https://github.com/gschup/ggrs), rollback is n
 No, Gopher64 uses [WebRTC](https://www.cloudflare.com/learning/video/how-webrtc-works/) for networking, including STUN/TURN for NAT traversal; port forwarding is not necessary.
 
 ## What is the bandwidth usage like?
-No specific measurements have been done, but Gopher64 netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
+No specific measurements have been taken, but Gopher64 netplay only sends key input data, not savestates or graphics, so bandwidth usage will be very low.
