@@ -21,6 +21,9 @@ Have player 1 try increasing the input delay by pressing `Alt+]`.
 
 It could also be that one (or more) of the players cannot run the game at full speed. They could try lowering the resolution upscaling setting if it is set higher than 1x (this doesn't take effect until the game is restarted).
 
+## Why does it say "Still connecting to netplay peers...Please wait..." when a match starts?
+Establishing a P2P mesh over the internet can be complicated. When the match begins, the emulator attempts various NAT traversal methods in order to get every player directly connected to every other player. Depending on the number of players and the types of internet connections involved, this can take a while.
+
 ## Is rollback supported?
 No, although Gopher64 uses [GGRS](https://github.com/gschup/ggrs), rollback is not currently supported.
 
