@@ -40,13 +40,15 @@ This feature can be used to emulate [N64-NetLib](https://github.com/buu342/N64-N
 
 This emulates the Voice Recognition Unit. Only two games support it: Hey You, Pikachu!, and Densha de Go!. If you are not using it, it should be off, or it will send strange input data to the controller port.
 
+VRU emulation is not supported on MacOS.
+
 ***
 
 ### Controller Configuration -> Transfer Pak
 
 When you enable the Transfer Pak for a controller, you will get 2 open file dialogs back-to-back. First, for the Game Boy ROM. Second, for the Game Boy RAM/Save.
 
-VRU emulation is not supported on MacOS.
+Transfer pak is not currently supported over netplay.
 
 ### Configure Input Profile -> Use DirectInput
 
