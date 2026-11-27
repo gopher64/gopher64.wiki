@@ -12,5 +12,5 @@
 | Change Controller Pak | , |
 
 ### Note:
-1. This keyboard profile is active when the Controller Assignment is "None" for Player 1.
+1. The default keyboard profile is active when the Controller Assignment is "None" for Player 1.
 2. When configuring a new input profile using a keyboard, the key you choose for "Hotkey Activator" will change the controller pak.
